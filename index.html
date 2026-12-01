@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Portfolio of Anvar Basha Thollamadugu, SAP MDG Functional Consultant (Analyst at Accenture): MDG-BP, MDG-S, SAP Ariba integration, DRF and IDoc replication to SAP ECC." />
+  <meta name="theme-color" content="#F5F9FF" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#05070D" media="(prefers-color-scheme: dark)" />
+  <meta property="og:title" content="Anvar Basha Thollamadugu — SAP MDG Functional Consultant" />
+  <meta property="og:description" content="SAP MDG (BP & Supplier), SAP Ariba SLP integration, DRF/IDoc replication, SAP MM alignment." />
+  <meta property="og:type" content="profile" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='40' fill='%230070F2'/%3E%3C/svg%3E" />
+  <script>
+    /* Apply saved / system theme before first paint (prevents white flash) */
+    try {
+      var t = localStorage.getItem('anvar_portfolio_theme');
+      if (t === 'dark' || !t) {
+        document.documentElement.classList.add('dark');
+      }
+    } catch (e) {}
+  </script>
+  <title>Anvar Basha Thollamadugu — SAP MDG Functional Consultant</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: { colors: {
+        /* "indigo" = SAP navy ramp (#0B1F3A) */
+        indigo: { 50:'#F5F9FF',100:'#E8F0FB',200:'#CFDDF0',300:'#A9BFDD',400:'#6F8DB5',500:'#3F5F8C',600:'#1F3D6B',700:'#14305A',800:'#0F2748',900:'#0B1F3A',950:'#07142A' },
+        /* "violet" = SAP blue ramp (#0070F2 / #7CC0FF) */
+        violet: { 50:'#EBF4FF',100:'#D6E8FF',200:'#B3D5FF',300:'#7CC0FF',400:'#3D9BFF',500:'#0070F2',600:'#005FCC',700:'#004DA8',800:'#003B82',900:'#002A5E',950:'#001A3A' }
+      } } }
+    };
+  </script>
+  <link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* ===== Motion (only for users who have not asked for reduced motion) ===== */
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal { transform: translateY(24px); transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); }
+      button:active, a.bg-violet-500:active { transform: scale(.97); }
+      #case-modal.flex, #resume-modal.flex { animation: kFade .22s ease both; }
+      #case-modal.flex > div, #resume-modal.flex > div { animation: kPop .3s cubic-bezier(.2,.8,.2,1) both; }
+      #mobile-menu:not(.hidden) { animation: kDrop .22s ease both; }
+      .project-card { animation: kCard .5s cubic-bezier(.2,.7,.2,1) both; }
+      .project-card:nth-child(2) { animation-delay: .06s; } .project-card:nth-child(3) { animation-delay: .12s; }
+      .project-card:nth-child(4) { animation-delay: .18s; } .project-card:nth-child(5) { animation-delay: .24s; }
+      .project-card:nth-child(6) { animation-delay: .30s; }
+      .fade-swap { animation: kSwap .35s ease both; }
+      @keyframes kFade { from { opacity: 0; } }
+      @keyframes kPop { from { opacity: 0; transform: translateY(14px) scale(.97); } }
+      @keyframes kDrop { from { opacity: 0; transform: translateY(-8px); } }
+      @keyframes kCard { from { opacity: 0; transform: translateY(16px); } }
+      @keyframes kSwap { from { opacity: 0; transform: translateY(6px); } }
+    }
+    /* Skip rendering work for off-screen sections until they are near the viewport */
+    main > section:not(#about) { content-visibility: auto; contain-intrinsic-size: auto 700px; }
+    /* ===== Visual refresh ===== */
+    html body { background-color: #F5F9FF; }
+    html.dark body { background-color: #05070D; }
+    body::before {
+      content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+      background-image:
+        radial-gradient(60rem 30rem at 85% -5%, rgba(0,112,242,.10), transparent 60%),
+        radial-gradient(50rem 30rem at -10% 10%, rgba(124,192,255,.28), transparent 60%);
+    }
+    html.dark body::before {
+      background-image:
+        radial-gradient(60rem 30rem at 85% -5%, rgba(0,112,242,.13), transparent 60%),
+        radial-gradient(50rem 30rem at -10% 10%, rgba(124,192,255,.05), transparent 60%);
+    }
+    /* Theme switch: no per-element transitions; a quick GPU cross-fade instead */
+    html.theme-switching *, html.theme-switching *::before, html.theme-switching *::after { transition: none !important; }
+    ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .18s; animation-timing-function: ease-out; }
+    ::selection { background: #B3D5FF; color: #111827; }
+    html.dark main .dark\:bg-slate-900 { background-color: rgba(12,18,32,.78); }
+    html.dark main .dark\:border-slate-800 { border-color: rgba(124,192,255,.13); }
+    html.dark header { background-color: rgba(5,7,13,.85); }
+
+    /* gradient primary buttons */
+    button.bg-violet-500, a.bg-violet-500 {
+      background-image: linear-gradient(135deg, #0070F2, #0058C7);
+      box-shadow: 0 8px 20px -8px rgba(0,112,242,.5);
+    }
+    button.bg-violet-500:hover { filter: brightness(1.08); }
+    html.dark button.bg-violet-500, html.dark a.bg-violet-500 {
+      background-image: linear-gradient(135deg, #1A86FF, #0070F2);
+      box-shadow: 0 8px 20px -8px rgba(0,112,242,.5);
+      border: 1px solid rgba(124,192,255,.35);
+    }
+    /* softer glow for the Preview Resume button (dark mode only) */
+    html.dark #preview-resume-btn { box-shadow: 0 4px 12px -6px rgba(0,112,242,.22); border-color: rgba(124,192,255,.2); }
+    /* dark surfaces tuned to the palette */
+    html.dark .dark\:bg-slate-950 { background-color: #05070D; }
+    html.dark .dark\:bg-slate-800 { background-color: #111A2B; }
+    html.dark #case-modal .dark\:bg-slate-900, html.dark #resume-modal .dark\:bg-slate-900 { background-color: #0B1322; }
+    html.dark .dark\:ring-slate-950 { --tw-ring-color: #05070D; }
+    .ring-indigo-50 { --tw-ring-color: #F5F9FF; }
+
+    /* hover lift on interactive cards, chips and pills */
+    .project-card, .stage-btn, #skills span, #credentials .shadow-sm {
+      transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+    }
+    .project-card:hover, .stage-btn:hover, #credentials .shadow-sm:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 30px -14px rgba(0,112,242,.35);
+    }
+    #skills span:hover { transform: translateY(-2px); border-color: #0070F2; }
+
+    /* hero glow blobs */
+    #about { position: relative; }
+    #about::before, #about::after {
+      content: ""; position: absolute; z-index: -1; pointer-events: none; border-radius: 9999px; will-change: transform;
+      animation: drift 14s ease-in-out infinite alternate;
+    }
+    #about::before { width: 18rem; height: 18rem; top: 1rem; right: -3rem; background: radial-gradient(circle, rgba(0,112,242,.25), transparent 65%); }
+    #about::after { width: 16rem; height: 16rem; bottom: 6rem; left: -4rem; background: radial-gradient(circle, rgba(124,192,255,.35), transparent 65%); animation-delay: -6s; }
+    @keyframes drift { to { transform: translate3d(1.5rem, 1.5rem, 0) scale(1.08); } }
+
+    /* scroll reveal */
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal.in { opacity: 1; transform: none; }
+
+    /* active nav link */
+    header nav div.hidden a.nav-active, #mobile-menu a.nav-active { color: #0070F2; font-weight: 700; }
+    html.dark header nav div.hidden a.nav-active, html.dark #mobile-menu a.nav-active { color: #7CC0FF; font-weight: 700; }
+    html { scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+      min-width: 320px;
+      overflow-x: hidden;
+      overflow-wrap: break-word;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto !important; }
+      * { transition: none !important; animation: none !important; }
+    }
+  </style>
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body class="bg-indigo-50/60 dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased transition-colors duration-200">
+
+  <div id="scroll-progress" class="fixed top-0 left-0 h-[3px] w-0 z-50 bg-gradient-to-r from-violet-600 via-violet-500 to-violet-300" aria-hidden="true"></div>
+
+  <!-- 1. NAVIGATION BAR -->
+  <header class="sticky top-0 z-30 bg-white/90 dark:bg-slate-900/90 backdrop-blur border-b border-indigo-200 dark:border-slate-800 transition-colors">
+    <nav class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="#about" class="font-bold text-base sm:text-lg tracking-tight text-slate-900 dark:text-white flex items-center gap-2 shrink-0">
+        <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+        <span class="sm:hidden">Anvar Basha</span><span class="hidden sm:inline">Anvar Basha Thollamadugu</span>
+      </a>
+
+      <div class="flex items-center gap-3 sm:gap-5">
+        <div class="hidden lg:flex items-center gap-4 text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-300">
+          <a href="#about" class="hover:text-violet-600 dark:hover:text-violet-400 transition-colors">About</a>
+          <a href="#architecture" class="hover:text-violet-600 dark:hover:text-violet-400 transition-colors whitespace-nowrap">Integration Flow</a>
+          <a href="#experience" class="hover:text-violet-600 dark:hover:text-violet-400 transition-colors">Experience</a>
+          <a href="#certifications" class="hover:text-violet-600 dark:hover:text-violet-400 transition-colors">Certifications</a>
+          <a href="#education" class="hover:text-violet-600 dark:hover:text-violet-400 transition-colors">Education</a>
+          <a href="#projects" class="hover:text-violet-600 dark:hover:text-violet-400 transition-colors">Projects</a>
+          <a href="#contact" class="hover:text-violet-600 dark:hover:text-violet-400 transition-colors">Contact</a>
+        </div>
+
+        <!-- Dark / Light Mode Toggle Button (Top Right Corner) -->
+        <button
+          id="theme-toggle-btn"
+          type="button"
+          aria-label="Toggle Dark or Light Mode"
+          class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-indigo-300 dark:border-slate-700 bg-indigo-50 dark:bg-slate-800 text-indigo-900 dark:text-amber-300 text-xs font-semibold hover:border-violet-400 transition-colors cursor-pointer shrink-0"
+        >
+          <svg id="theme-icon-moon" class="w-4 h-4 text-indigo-800" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+          </svg>
+          <svg id="theme-icon-sun" class="w-4 h-4 text-amber-400 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+          </svg>
+          <span id="theme-toggle-label" class="hidden sm:inline">Dark Mode</span>
+        </button>
+
+        <!-- Mobile / tablet menu button -->
+        <button id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"
+          class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-lg border border-indigo-300 dark:border-slate-700 bg-indigo-50 dark:bg-slate-800 text-indigo-900 dark:text-slate-200 cursor-pointer shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-indigo-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 grid grid-cols-2 sm:grid-cols-3 gap-1 text-sm font-medium text-slate-700 dark:text-slate-300">
+        <a href="#about" class="px-3 py-2.5 rounded-lg hover:bg-indigo-50 dark:hover:bg-slate-800">About</a>
+        <a href="#architecture" class="px-3 py-2.5 rounded-lg hover:bg-indigo-50 dark:hover:bg-slate-800">Integration Flow</a>
+        <a href="#experience" class="px-3 py-2.5 rounded-lg hover:bg-indigo-50 dark:hover:bg-slate-800">Experience</a>
+        <a href="#certifications" class="px-3 py-2.5 rounded-lg hover:bg-indigo-50 dark:hover:bg-slate-800">Certifications</a>
+        <a href="#education" class="px-3 py-2.5 rounded-lg hover:bg-indigo-50 dark:hover:bg-slate-800">Education</a>
+        <a href="#projects" class="px-3 py-2.5 rounded-lg hover:bg-indigo-50 dark:hover:bg-slate-800">Projects</a>
+        <a href="#contact" class="px-3 py-2.5 rounded-lg hover:bg-indigo-50 dark:hover:bg-slate-800">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6">
+
+    <!-- 2. HERO / ABOUT SECTION -->
+    <section id="about" class="py-14 md:py-20">
+      <div class="flex flex-wrap items-center gap-2 mb-4">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-indigo-100 dark:bg-indigo-950/80 text-indigo-800 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">
+          SAP MDG (BP &amp; Supplier) • SAP Ariba SLP • SAP MM
+        </span>
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-violet-100 dark:bg-violet-950/80 text-violet-800 dark:text-violet-300 border border-violet-200 dark:border-violet-800">
+          <span class="w-1.5 h-1.5 rounded-full bg-violet-500"></span>
+          Analyst at Accenture
+        </span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight leading-tight pb-1 mb-3 bg-gradient-to-r from-indigo-800 via-violet-600 to-violet-400 dark:from-white dark:via-violet-300 dark:to-violet-400 bg-clip-text text-transparent">
+        Anvar Basha Thollamadugu
+      </h1>
+      <p class="text-lg sm:text-xl font-semibold text-indigo-800 dark:text-indigo-400 mb-5">
+        SAP MDG Functional Consultant
+      </p>
+      <p class="text-base sm:text-lg text-slate-700 dark:text-slate-300 max-w-2xl leading-relaxed mb-8">
+        Currently an <strong class="font-semibold text-violet-700 dark:text-violet-400">Analyst at Accenture</strong> specializing in <strong class="font-semibold text-indigo-900 dark:text-indigo-300">Business Partner (BP)</strong> and <strong class="font-semibold text-violet-700 dark:text-violet-400">Supplier Master Data Governance</strong>. Experienced in integrating <strong class="font-semibold text-indigo-900 dark:text-indigo-300">SAP Ariba Supplier Management</strong> with SAP MDG via <strong class="font-semibold text-slate-900 dark:text-white">Web Services (SOAP/SOA)</strong>, replicating governed master data to <strong class="font-semibold text-slate-900 dark:text-white">SAP ECC systems via IDocs</strong>, and aligning procurement processes with <strong class="font-semibold text-violet-700 dark:text-violet-400">SAP MM</strong>.
+      </p>
+
+      <!-- Action Buttons: Preview Resume + Social Links -->
+      <div class="flex flex-wrap items-center gap-3 mb-10 no-print">
+        <button
+          id="preview-resume-btn"
+          type="button"
+          class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-violet-500 text-white text-sm font-semibold hover:bg-violet-600 shadow-sm transition-colors cursor-pointer"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+          </svg>
+          Preview Resume
+        </button>
+        <a
+          href="https://www.linkedin.com/in/anvarbasha"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-white dark:bg-slate-900 border border-indigo-300 dark:border-slate-700 text-indigo-800 dark:text-indigo-300 text-sm font-medium hover:border-violet-400 hover:text-violet-600 dark:hover:text-violet-400 transition-colors"
+        >
+          LinkedIn ↗
+        </a>
+      </div>
+
+      <!-- 3-Stat Quick Summary Strip -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="bg-white dark:bg-slate-900 rounded-xl border border-indigo-200 dark:border-slate-800 p-4 shadow-sm">
+          <p class="text-xs font-semibold uppercase tracking-wider text-indigo-800 dark:text-indigo-400">Experience</p>
+          <p class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white mt-1">Accenture (2+ Yrs)</p>
+          <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">Promoted to Analyst (Nov 2026)</p>
+        </div>
+        <div class="bg-white dark:bg-slate-900 rounded-xl border border-violet-200 dark:border-slate-800 p-4 shadow-sm">
+          <p class="text-xs font-semibold uppercase tracking-wider text-violet-700 dark:text-violet-400">Integration Landscape</p>
+          <p class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white mt-1">Ariba → MDG → ECC</p>
+          <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">SOAP Web Services &amp; ALE IDocs</p>
+        </div>
+        <div class="bg-white dark:bg-slate-900 rounded-xl border border-indigo-200 dark:border-slate-800 p-4 shadow-sm">
+          <p class="text-xs font-semibold uppercase tracking-wider text-indigo-800 dark:text-indigo-400">SAP Certifications</p>
+          <p class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white mt-1">2 SAP Certifications</p>
+          <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">S/4HANA Sourcing &amp; Enterprise AI</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INTERACTIVE END-TO-END INTEGRATION ARCHITECTURE EXPLORER -->
+    <section id="architecture" class="py-12 border-t border-indigo-200 dark:border-slate-800">
+      <div class="mb-6">
+        <span class="text-xs font-semibold uppercase tracking-wider text-violet-600 dark:text-violet-400">Interactive Architecture</span>
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white mt-1">End-to-End Supplier Integration Landscape</h2>
+        <p class="text-slate-600 dark:text-slate-400 text-sm mt-1">Click each stage below to inspect how supplier data flows from SAP Ariba into SAP MDG and down to SAP ECC &amp; SAP MM.</p>
+      </div>
+
+      <!-- 4 Stage Selector Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-5" role="group" aria-label="Integration stages">
+        <button type="button" data-stage="0" class="stage-btn text-left p-4 rounded-xl border-2 border-violet-500 bg-violet-50/70 dark:bg-slate-900 transition-all cursor-pointer">
+          <div class="flex items-center justify-between mb-1.5">
+            <span class="text-xs font-bold uppercase tracking-wider text-violet-700 dark:text-violet-400">Step 1 • Source</span>
+            <span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-violet-200/80 dark:bg-violet-950 text-violet-900 dark:text-violet-300">Web Services</span>
+          </div>
+          <p class="font-bold text-slate-900 dark:text-white text-sm">SAP Ariba Supplier Mgmt</p>
+          <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">Onboarding &amp; Qualification</p>
+        </button>
+
+        <button type="button" data-stage="1" class="stage-btn text-left p-4 rounded-xl border border-indigo-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-violet-300 transition-all cursor-pointer">
+          <div class="flex items-center justify-between mb-1.5">
+            <span class="text-xs font-bold uppercase tracking-wider text-indigo-800 dark:text-indigo-400">Step 2 • Hub</span>
+            <span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-indigo-100 dark:bg-indigo-950 text-indigo-800 dark:text-indigo-300">MDG-BP / MDG-S</span>
+          </div>
+          <p class="font-bold text-slate-900 dark:text-white text-sm">SAP MDG Governance</p>
+          <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">BRF+ Workflow &amp; CVI</p>
+        </button>
+
+        <button type="button" data-stage="2" class="stage-btn text-left p-4 rounded-xl border border-indigo-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-violet-300 transition-all cursor-pointer">
+          <div class="flex items-center justify-between mb-1.5">
+            <span class="text-xs font-bold uppercase tracking-wider text-indigo-800 dark:text-indigo-400">Step 3 • Replication</span>
+            <span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-violet-100 dark:bg-violet-950 text-violet-800 dark:text-violet-300">DRF + IDocs</span>
+          </div>
+          <p class="font-bold text-slate-900 dark:text-white text-sm">MDG to SAP ECC</p>
+          <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">CREMAS / ADRMAS Distribution</p>
+        </button>
+
+        <button type="button" data-stage="3" class="stage-btn text-left p-4 rounded-xl border border-indigo-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-violet-300 transition-all cursor-pointer">
+          <div class="flex items-center justify-between mb-1.5">
+            <span class="text-xs font-bold uppercase tracking-wider text-indigo-800 dark:text-indigo-400">Step 4 • Execution</span>
+            <span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-indigo-100 dark:bg-indigo-950 text-indigo-800 dark:text-indigo-300">SAP MM</span>
+          </div>
+          <p class="font-bold text-slate-900 dark:text-white text-sm">SAP ECC (MM Procurement)</p>
+          <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">P2P, Purchasing Org &amp; POs</p>
+        </button>
+      </div>
+
+      <!-- Stage Detail Inspector Panel -->
+      <div id="stage-detail-card" aria-live="polite" class="bg-white dark:bg-slate-900 rounded-2xl border border-indigo-200 dark:border-slate-800 p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <h3 id="stage-title" class="text-lg font-bold text-slate-900 dark:text-white"></h3>
+          <span id="stage-protocol" class="px-3 py-1 rounded-full text-xs font-semibold bg-violet-100 dark:bg-violet-950 text-violet-800 dark:text-violet-300 border border-violet-200 dark:border-violet-800"></span>
+        </div>
+        <p id="stage-desc" class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed mb-4"></p>
+        <div class="grid sm:grid-cols-2 gap-3 text-xs">
+          <div class="p-3.5 rounded-xl bg-indigo-50/70 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-800/70">
+            <p class="font-semibold text-indigo-900 dark:text-indigo-300 mb-1">Key Technical &amp; Functional Objects</p>
+            <p id="stage-objects" class="text-slate-700 dark:text-slate-300"></p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-violet-50/70 dark:bg-violet-950/40 border border-violet-200 dark:border-violet-800/70">
+            <p class="font-semibold text-violet-900 dark:text-violet-300 mb-1">Governance &amp; Validation Checkpoints</p>
+            <p id="stage-checks" class="text-slate-700 dark:text-slate-300"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CAREER EXPERIENCE TIMELINE (ACCENTURE) -->
+    <section id="experience" class="py-12 border-t border-indigo-200 dark:border-slate-800">
+      <div class="mb-8">
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Work Experience</h2>
+        <p class="text-slate-600 dark:text-slate-400 mt-1">Career progression at <strong class="font-semibold text-slate-800 dark:text-slate-200">Accenture</strong> delivering SAP Master Data Governance and Procurement integrations.</p>
+      </div>
+
+      <div class="relative pl-6 border-l-2 border-indigo-300 dark:border-indigo-700 space-y-8">
+        <!-- Current Role: Analyst -->
+        <div class="relative bg-white dark:bg-slate-900 rounded-xl border border-violet-200 dark:border-slate-800 p-6 shadow-sm">
+          <span class="absolute -left-[33px] top-6 w-4 h-4 rounded-full bg-violet-500 ring-4 ring-indigo-50 dark:ring-slate-950"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <div>
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white">Analyst — SAP MDG Functional Consultant</h3>
+              <p class="text-sm font-semibold text-indigo-800 dark:text-indigo-400">Accenture</p>
+            </div>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-violet-100 dark:bg-violet-950 text-violet-800 dark:text-violet-300 border border-violet-200 dark:border-violet-800">
+              <span class="w-1.5 h-1.5 rounded-full bg-violet-500"></span>
+              Nov 2026 – Present
+            </span>
+          </div>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
+            Leading functional design for SAP MDG Business Partner (BP) and Supplier (MDG-S) governance, end-to-end integration between SAP Ariba Supplier Management and MDG via Web Services, and outbound IDoc replication to SAP ECC systems supporting SAP MM purchasing operations.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-0.5 rounded-md text-xs font-medium bg-indigo-50 dark:bg-slate-800 text-indigo-900 dark:text-indigo-300 border border-indigo-200/70 dark:border-slate-700">SAP Ariba → MDG (Web Services)</span>
+            <span class="px-2.5 py-0.5 rounded-md text-xs font-medium bg-indigo-50 dark:bg-slate-800 text-indigo-900 dark:text-indigo-300 border border-indigo-200/70 dark:border-slate-700">MDG → SAP ECC (IDocs)</span>
+            <span class="px-2.5 py-0.5 rounded-md text-xs font-medium bg-indigo-50 dark:bg-slate-800 text-indigo-900 dark:text-indigo-300 border border-indigo-200/70 dark:border-slate-700">MDG-BP &amp; MDG-S</span>
+            <span class="px-2.5 py-0.5 rounded-md text-xs font-medium bg-indigo-50 dark:bg-slate-800 text-indigo-900 dark:text-indigo-300 border border-indigo-200/70 dark:border-slate-700">SAP MM Alignment</span>
+          </div>
+        </div>
+
+        <!-- Previous Role: Associate -->
+        <div class="relative bg-white dark:bg-slate-900 rounded-xl border border-indigo-200 dark:border-slate-800 p-6 shadow-sm">
+          <span class="absolute -left-[33px] top-6 w-4 h-4 rounded-full bg-indigo-500 ring-4 ring-indigo-50 dark:ring-slate-950"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <div>
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white">Associate — SAP MDG Functional Consultant</h3>
+              <p class="text-sm font-semibold text-indigo-800 dark:text-indigo-400">Accenture</p>
+            </div>
+            <span class="px-3 py-1 rounded-full text-xs font-semibold bg-indigo-100 dark:bg-indigo-950 text-indigo-800 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">
+              Aug 2024 – Nov 2026
+            </span>
+          </div>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
+            Configured Change Request types, BRF+ workflows, Floorplan Manager (FPM) UI enhancements, field validations/derivations, and IDoc/SOA monitoring for Supplier and Business Partner master data across MDG and ECC landscapes.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-0.5 rounded-md text-xs font-medium bg-indigo-50 dark:bg-slate-800 text-indigo-900 dark:text-indigo-300 border border-indigo-200/70 dark:border-slate-700">Change Requests &amp; BRF+</span>
+            <span class="px-2.5 py-0.5 rounded-md text-xs font-medium bg-indigo-50 dark:bg-slate-800 text-indigo-900 dark:text-indigo-300 border border-indigo-200/70 dark:border-slate-700">Data Quality &amp; Duplicate Check</span>
+            <span class="px-2.5 py-0.5 rounded-md text-xs font-medium bg-indigo-50 dark:bg-slate-800 text-indigo-900 dark:text-indigo-300 border border-indigo-200/70 dark:border-slate-700">DRF &amp; IDoc Monitoring</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CERTIFICATIONS & EDUCATION SECTION -->
+    <section id="certifications" class="py-12 border-t border-indigo-200 dark:border-slate-800">
+      <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-1">SAP Certifications</h2>
+      <p class="text-sm text-slate-600 dark:text-slate-400 mb-5">SAP credentials in S/4HANA Sourcing &amp; Procurement and Enterprise AI.</p>
+      <div id="credentials" class="grid sm:grid-cols-2 gap-3.5">
+            <div class="bg-white dark:bg-slate-900 rounded-xl border border-violet-200 dark:border-slate-800 p-4 shadow-sm flex flex-col justify-between">
+              <div>
+                <span class="inline-block px-2 py-0.5 rounded text-[11px] font-bold bg-violet-100 dark:bg-violet-950 text-violet-800 dark:text-violet-300 mb-2">SAP Certified Associate</span>
+                <h3 class="font-semibold text-sm text-slate-900 dark:text-white leading-snug">
+                  SAP S/4HANA Cloud Private Edition — Sourcing and Procurement
+                </h3>
+              </div>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mt-3 pt-2 border-t border-slate-100 dark:border-slate-800">Issued by SAP • Procurement &amp; MM</p>
+            </div>
+            <div class="bg-white dark:bg-slate-900 rounded-xl border border-indigo-200 dark:border-slate-800 p-4 shadow-sm flex flex-col justify-between">
+              <div>
+                <span class="inline-block px-2 py-0.5 rounded text-[11px] font-bold bg-indigo-100 dark:bg-indigo-950 text-indigo-800 dark:text-indigo-300 mb-2">SAP Certified</span>
+                <h3 class="font-semibold text-sm text-slate-900 dark:text-white leading-snug">
+                  Positioning AI in the Autonomous Enterprise
+                </h3>
+              </div>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mt-3 pt-2 border-t border-slate-100 dark:border-slate-800">Issued by SAP • Autonomous Enterprise</p>
+            </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section id="education" class="py-12 border-t border-indigo-200 dark:border-slate-800">
+      <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-1">Education</h2>
+      <p class="text-sm text-slate-600 dark:text-slate-400 mb-5">Academic background.</p>
+      <div class="bg-white dark:bg-slate-900 rounded-xl border border-indigo-200 dark:border-slate-800 p-5 shadow-sm max-w-xl">
+        <div class="flex flex-wrap items-center gap-2 mb-3">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-100 dark:bg-indigo-950 text-indigo-800 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">Bachelor of Technology (B.Tech)</span>
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-violet-100 dark:bg-violet-950 text-violet-800 dark:text-violet-300 border border-violet-200 dark:border-violet-800">Graduated - 2024</span>
+        </div>
+        <h3 class="font-bold text-base text-slate-900 dark:text-white leading-snug">Electronics and Communication Engineering (ECE)</h3>
+        <p class="text-sm font-semibold text-violet-700 dark:text-violet-400 mt-1">Annamacharya University</p>
+      </div>
+    </section>
+
+    <!-- 6. CORE SAP MDG & PROCUREMENT EXPERTISE PILLS -->
+    <section id="skills" class="py-10 border-t border-indigo-200 dark:border-slate-800">
+      <h2 class="text-sm font-semibold uppercase tracking-wider text-indigo-800 dark:text-indigo-400 mb-4">
+        Core SAP MDG, Integration &amp; Functional Capabilities
+      </h2>
+      <div class="flex flex-wrap gap-2.5">
+        <span class="px-3 py-1.5 rounded-lg text-sm font-medium bg-white dark:bg-slate-900 border border-indigo-200 dark:border-slate-800 text-indigo-900 dark:text-indigo-300 shadow-sm">MDG-BP (Business Partner)</span>
+        <span class="px-3 py-1.5 rounded-lg text-sm font-medium bg-white dark:bg-slate-900 border border-violet-200 dark:border-slate-800 text-violet-800 dark:text-violet-300 shadow-sm">MDG-S (Supplier Governance)</span>
+        <span class="px-3 py-1.5 rounded-lg text-sm font-medium bg-white dark:bg-slate-900 border border-violet-200 dark:border-slate-800 text-violet-800 dark:text-violet-300 shadow-sm">SAP Ariba Supplier Management (SLP)</span>
+        <span class="px-3 py-1.5 rounded-lg text-sm font-medium bg-white dark:bg-slate-900 border border-indigo-200 dark:border-slate-800 text-indigo-900 dark:text-indigo-300 shadow-sm">Web Services Integration (SOAP / SOA)</span>
+        <span class="px-3 py-1.5 rounded-lg text-sm font-medium bg-white dark:bg-slate-900 border border-violet-200 dark:border-slate-800 text-violet-800 dark:text-violet-300 shadow-sm">MDG to SAP ECC Replication via IDocs</span>
+        <span class="px-3 py-1.5 rounded-lg text-sm font-medium bg-white dark:bg-slate-900 border border-indigo-200 dark:border-slate-800 text-indigo-900 dark:text-indigo-300 shadow-sm">SAP MM (Materials Management)</span>
+        <span class="px-3 py-1.5 rounded-lg text-sm font-medium bg-white dark:bg-slate-900 border border-violet-200 dark:border-slate-800 text-violet-800 dark:text-violet-300 shadow-sm">BRF+ Rule-Based Workflow</span>
+        <span class="px-3 py-1.5 rounded-lg text-sm font-medium bg-white dark:bg-slate-900 border border-indigo-200 dark:border-slate-800 text-indigo-900 dark:text-indigo-300 shadow-sm">Customer-Vendor Integration (CVI)</span>
+        <span class="px-3 py-1.5 rounded-lg text-sm font-medium bg-white dark:bg-slate-900 border border-violet-200 dark:border-slate-800 text-violet-800 dark:text-violet-300 shadow-sm">Data Replication Framework (DRF)</span>
+        <span class="px-3 py-1.5 rounded-lg text-sm font-medium bg-white dark:bg-slate-900 border border-indigo-200 dark:border-slate-800 text-indigo-900 dark:text-indigo-300 shadow-sm">Process Modelling</span>
+        <span class="px-3 py-1.5 rounded-lg text-sm font-medium bg-white dark:bg-slate-900 border border-violet-200 dark:border-slate-800 text-violet-800 dark:text-violet-300 shadow-sm">UI Modelling</span>
+        <span class="px-3 py-1.5 rounded-lg text-sm font-medium bg-white dark:bg-slate-900 border border-indigo-200 dark:border-slate-800 text-indigo-900 dark:text-indigo-300 shadow-sm">Key Mapping</span>
+        <span class="px-3 py-1.5 rounded-lg text-sm font-medium bg-white dark:bg-slate-900 border border-violet-200 dark:border-slate-800 text-violet-800 dark:text-violet-300 shadow-sm">Value Mapping</span>
+        <span class="px-3 py-1.5 rounded-lg text-sm font-medium bg-white dark:bg-slate-900 border border-indigo-200 dark:border-slate-800 text-indigo-900 dark:text-indigo-300 shadow-sm">Change Request</span>
+        <span class="px-3 py-1.5 rounded-lg text-sm font-medium bg-white dark:bg-slate-900 border border-violet-200 dark:border-slate-800 text-violet-800 dark:text-violet-300 shadow-sm">Continuous Improvement</span>
+      </div>
+    </section>
+
+    <!-- 7. PROJECTS SECTION WITH INTERACTIVE FILTER & CASE STUDY MODAL -->
+    <section id="projects" class="py-14 border-t border-indigo-200 dark:border-slate-800">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Key MDG &amp; Integration Implementations</h2>
+          <p class="text-slate-600 dark:text-slate-400 mt-1">Filter by domain area (<span id="project-count" class="font-semibold text-violet-600 dark:text-violet-400">6</span> shown) or click any card to view the case study.</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div id="filter-bar" class="flex flex-wrap gap-2 no-print" role="group" aria-label="Filter projects by domain">
+          <button type="button" data-filter="all" aria-pressed="true" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-violet-500 text-white transition-colors cursor-pointer">
+            All
+          </button>
+          <button type="button" data-filter="integration" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-900 border border-indigo-300 dark:border-slate-700 text-indigo-800 dark:text-indigo-300 hover:bg-indigo-100 dark:hover:bg-slate-800 transition-colors cursor-pointer">
+            Ariba &amp; ECC Integration
+          </button>
+          <button type="button" data-filter="bp" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-900 border border-indigo-300 dark:border-slate-700 text-indigo-800 dark:text-indigo-300 hover:bg-indigo-100 dark:hover:bg-slate-800 transition-colors cursor-pointer">
+            Business Partner
+          </button>
+          <button type="button" data-filter="supplier" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-900 border border-indigo-300 dark:border-slate-700 text-indigo-800 dark:text-indigo-300 hover:bg-indigo-100 dark:hover:bg-slate-800 transition-colors cursor-pointer">
+            Supplier (MDG-S)
+          </button>
+          <button type="button" data-filter="workflow" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-900 border border-indigo-300 dark:border-slate-700 text-indigo-800 dark:text-indigo-300 hover:bg-indigo-100 dark:hover:bg-slate-800 transition-colors cursor-pointer">
+            Workflow &amp; Data Quality
+          </button>
+        </div>
+      </div>
+
+      <!-- Dynamic Project Grid (rendered by JS) -->
+      <div id="projects-grid" class="grid gap-6 sm:grid-cols-2"></div>
+    </section>
+
+    <!-- 8. CONTACT SECTION WITH DIRECT "SEND A MESSAGE" FORM -->
+    <section id="contact" class="py-16 border-t border-indigo-200 dark:border-slate-800">
+      <div class="bg-gradient-to-br from-indigo-100/80 via-white to-violet-50 dark:from-slate-900 dark:via-slate-900 dark:to-slate-800 rounded-2xl border border-indigo-200 dark:border-slate-800 p-6 sm:p-8 md:p-10 flex flex-col gap-8 shadow-sm">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+          <div>
+            <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Let's Connect</h2>
+            <p class="text-slate-700 dark:text-slate-300 mt-1">
+              Anvar Basha Thollamadugu • SAP MDG Functional Consultant
+            </p>
+            <div class="flex flex-wrap items-center gap-4 mt-3 text-sm font-semibold">
+              <a href="https://www.linkedin.com/in/anvarbasha" target="_blank" rel="noopener noreferrer" class="text-indigo-800 dark:text-indigo-400 hover:text-violet-600 dark:hover:text-violet-400 transition-colors">
+                linkedin.com/in/anvarbasha ↗
+              </a>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-3">
+            <span id="email-text" class="px-3.5 py-2 rounded-lg bg-white dark:bg-slate-950 border border-indigo-200 dark:border-slate-700 text-slate-800 dark:text-slate-200 text-sm font-mono break-all">
+              anwaranwar30512@gmail.com
+            </span>
+            <button
+              id="copy-email-btn"
+              type="button"
+              class="px-4 py-2 rounded-lg bg-violet-500 text-white text-sm font-medium hover:bg-violet-600 transition-colors cursor-pointer"
+            >
+              Copy Email
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FLOATING SCROLL-TO-TOP ARROW BUTTON -->
+  <button
+    id="scroll-top-btn"
+    type="button"
+    aria-label="Scroll to top"
+    title="Back to top"
+    class="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 hidden items-center justify-center w-11 h-11 rounded-full bg-violet-500 text-white shadow-lg hover:bg-violet-600 hover:-translate-y-0.5 transition-all cursor-pointer"
+  >
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+    </svg>
+  </button>
+
+  <!-- CASE STUDY MODAL -->
+  <div id="case-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl border border-indigo-200 dark:border-slate-700 max-w-xl w-full max-h-[90dvh] overflow-y-auto p-5 sm:p-6 md:p-8 shadow-xl">
+      <div class="flex items-start justify-between gap-4 mb-4">
+        <div>
+          <span id="modal-badge" class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold mb-2"></span>
+          <h3 id="modal-title" class="text-xl font-bold text-slate-900 dark:text-white"></h3>
+        </div>
+        <button id="close-modal-btn" type="button" class="p-1.5 rounded-lg text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-white hover:bg-indigo-50 dark:hover:bg-slate-800 transition-colors cursor-pointer" aria-label="Close modal">
+          ✕
+        </button>
+      </div>
+
+      <div class="space-y-4 text-sm text-slate-700 dark:text-slate-300">
+        <div class="p-3.5 rounded-xl bg-indigo-50/70 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-800">
+          <p class="font-semibold text-indigo-900 dark:text-indigo-300 mb-1">Business Requirement</p>
+          <p id="modal-challenge"></p>
+        </div>
+        <div class="p-3.5 rounded-xl bg-violet-50/70 dark:bg-violet-950/40 border border-violet-200 dark:border-violet-800">
+          <p class="font-semibold text-violet-900 dark:text-violet-300 mb-1">SAP MDG Functional Solution</p>
+          <p id="modal-solution"></p>
+        </div>
+        <div>
+          <p class="font-semibold text-slate-900 dark:text-white mb-2">Key Deliverables &amp; Configuration</p>
+          <div id="modal-skills" class="flex flex-wrap gap-2"></div>
+        </div>
+      </div>
+
+      <div class="mt-6 pt-4 border-t border-indigo-100 dark:border-slate-800 flex justify-end">
+        <button id="modal-done-btn" type="button" class="px-4 py-2 rounded-lg bg-violet-500 text-white text-sm font-medium hover:bg-violet-600 transition-colors cursor-pointer">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- STRUCTURED RESUME PREVIEW & PDF DOWNLOAD MODAL (Matches uploaded 2-column executive layout) -->
+  <div id="resume-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-2 sm:p-4" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl border border-indigo-200 dark:border-slate-700 max-w-4xl w-full max-h-[94dvh] flex flex-col shadow-2xl">
+      <!-- Modal Top Header Bar -->
+      <div class="flex items-center justify-between gap-3 px-4 sm:px-6 py-3 sm:py-4 border-b border-indigo-200 dark:border-slate-800 no-print">
+        <div>
+          <h3 id="resume-modal-title" class="text-lg font-bold text-slate-900 dark:text-white">Structured Resume Preview</h3>
+          <p class="text-xs text-slate-600 dark:text-slate-400">Resume preview in the 2-column executive style.</p>
+        </div>
+        <button id="close-resume-modal-btn" type="button" class="p-1.5 rounded-lg text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-white hover:bg-indigo-50 dark:hover:bg-slate-800 transition-colors cursor-pointer" aria-label="Close resume preview">
+          ✕
+        </button>
+      </div>
+
+      <!-- Printable / PDF-Exportable 2-Column Executive Resume Sheet -->
+      <div class="p-2 sm:p-6 overflow-y-auto bg-slate-100 dark:bg-slate-950">
+        <div id="resume-sheet" class="bg-white text-slate-800 rounded-lg border border-slate-200 p-5 sm:p-8 md:p-10 shadow-sm mx-auto max-w-[794px]">
+
+          <!-- TOP HEADER: BOLD FIRST NAME + LIGHT LAST NAME, SUBTITLE BELOW -->
+          <div class="mb-7">
+            <h4 class="text-lg min-[400px]:text-2xl sm:text-3xl tracking-wider sm:tracking-widest uppercase break-words text-slate-900">
+              <span class="font-extrabold">ANVAR BASHA</span> <span class="font-light text-slate-700">THOLLAMADUGU</span>
+            </h4>
+            <p class="text-xs sm:text-sm tracking-[0.18em] uppercase text-slate-500 font-medium mt-1">
+              SAP MDG FUNCTIONAL CONSULTANT
+            </p>
+          </div>
+
+          <!-- TWO-COLUMN BODY -->
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+
+            <!-- LEFT COLUMN (4 cols) -->
+            <div class="md:col-span-4 space-y-6 text-xs">
+
+              <!-- CONTACT -->
+              <div>
+                <h5 class="text-xs font-extrabold uppercase tracking-[0.16em] text-slate-900 mb-3">CONTACT</h5>
+                <ul class="space-y-2 text-[11px] text-slate-600">
+                  <li class="flex items-start gap-2">
+                    <span class="text-slate-900 font-bold">✉</span>
+                    <span class="break-all">anwaranwar30512@gmail.com</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-slate-900 font-bold">🔗</span>
+                    <span class="break-all">www.linkedin.com/in/anvarbasha</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-slate-900 font-bold">🏢</span>
+                    <span>Accenture (Analyst)</span>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- EDUCATION -->
+              <div>
+                <h5 class="text-xs font-extrabold uppercase tracking-[0.16em] text-slate-900 mb-3">EDUCATION</h5>
+                <div class="space-y-1 text-[11px]">
+                  <p class="font-bold uppercase text-slate-800">ANNAMACHARYA UNIVERSITY</p>
+                  <ul class="list-disc list-inside text-slate-600 space-y-0.5 pt-1">
+                    <li>Bachelor of Technology (B.Tech)</li>
+                    <li>Electronics &amp; Communication Engineering (ECE)</li>
+                    <li>Graduated - 2024</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- SKILLS -->
+              <div>
+                <h5 class="text-xs font-extrabold uppercase tracking-[0.16em] text-slate-900 mb-3">SKILLS</h5>
+                <ul class="list-disc list-inside text-[11px] text-slate-600 space-y-1.5">
+                  <li>SAP MDG-BP (Business Partner)</li>
+                  <li>SAP MDG-S (Supplier Governance)</li>
+                  <li>SAP Ariba SLP Integration</li>
+                  <li>SOAP / SOA Web Services</li>
+                  <li>MDG to SAP ECC via ALE IDocs</li>
+                  <li>SAP MM (Purchasing Views)</li>
+                  <li>BRF+ Rule-Based Workflows</li>
+                  <li>Customer-Vendor Integration (CVI)</li>
+                  <li>Data Replication Framework (DRF)</li>
+                  <li>FPM UI &amp; Data Model Extension</li>
+                </ul>
+              </div>
+
+            </div>
+
+            <!-- RIGHT COLUMN (8 cols) -->
+            <div class="md:col-span-8 space-y-6">
+
+              <!-- PROFILE -->
+              <div>
+                <h5 class="text-xs font-extrabold uppercase tracking-[0.16em] text-slate-900 border-b border-slate-400 pb-1.5 mb-2.5">
+                  PROFILE
+                </h5>
+                <p class="text-[11.5px] text-slate-600 leading-relaxed">
+                  SAP Master Data Governance (MDG) Functional Consultant at Accenture with specialized experience in Business Partner (MDG-BP) and Supplier Master Data Governance (MDG-S). Proven track record in integrating SAP Ariba Supplier Management with SAP MDG via Web Services (SOAP/SOA), replicating governed master data to SAP ECC systems via ALE IDocs (CREMAS/ADRMAS) and DRF, and aligning master data governance with SAP MM procurement processes.
+                </p>
+              </div>
+
+              <!-- WORK EXPERIENCE (WITH VERTICAL TIMELINE LINE & DOTS MATCHING TEMPLATE) -->
+              <div>
+                <h5 class="text-xs font-extrabold uppercase tracking-[0.16em] text-slate-900 border-b border-slate-400 pb-1.5 mb-3.5">
+                  WORK EXPERIENCE
+                </h5>
+
+                <div class="relative pl-5 border-l border-slate-400 space-y-5">
+                  <!-- Role 1: Analyst -->
+                  <div class="relative">
+                    <span class="absolute -left-[24.5px] top-1 w-2.5 h-2.5 rounded-full bg-slate-800"></span>
+                    <div class="flex flex-wrap items-baseline justify-between gap-2">
+                      <h6 class="text-xs font-bold text-slate-900">Accenture</h6>
+                      <span class="text-[10.5px] font-semibold uppercase text-slate-500">NOV 2026 - PRESENT</span>
+                    </div>
+                    <p class="text-[11px] text-slate-600 font-medium mb-1.5">Analyst — SAP MDG Functional Consultant</p>
+                    <ul class="list-disc list-inside text-[11px] text-slate-600 space-y-1 leading-relaxed">
+                      <li>Lead functional design and governance enhancements for SAP MDG Business Partner (MDG-BP) and Supplier (MDG-S) domains.</li>
+                      <li>Configure and manage real-time integration between SAP Ariba Supplier Management (SLP) and SAP MDG via SOAP Web Services.</li>
+                      <li>Oversee outbound Data Replication Framework (DRF) and ALE IDoc (CREMAS/ADRMAS) distribution from MDG to SAP ECC systems supporting SAP MM purchasing views.</li>
+                    </ul>
+                  </div>
+
+                  <!-- Role 2: Associate -->
+                  <div class="relative">
+                    <span class="absolute -left-[24.5px] top-1 w-2.5 h-2.5 rounded-full bg-slate-800"></span>
+                    <div class="flex flex-wrap items-baseline justify-between gap-2">
+                      <h6 class="text-xs font-bold text-slate-900">Accenture</h6>
+                      <span class="text-[10.5px] font-semibold uppercase text-slate-500">AUG 2024 - NOV 2026</span>
+                    </div>
+                    <p class="text-[11px] text-slate-600 font-medium mb-1.5">Associate — SAP MDG Functional Consultant</p>
+                    <ul class="list-disc list-inside text-[11px] text-slate-600 space-y-1 leading-relaxed">
+                      <li>Configured Change Request types, BRF+ Rule-Based Workflow decision tables (Single-Value, User Agent, Non-User Agent), and step-dependent Floorplan Manager (FPM) UI controls.</li>
+                      <li>Implemented custom validations, derivations, address/tax duplicate checks, and Customer-Vendor Integration (CVI) synchronization.</li>
+                      <li>Monitored and resolved IDoc and Web Service replication issues across MDG and SAP ECC landscapes.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SAP CERTIFICATIONS -->
+              <div>
+                <h5 class="text-xs font-extrabold uppercase tracking-[0.16em] text-slate-900 border-b border-slate-400 pb-1.5 mb-3">
+                  SAP CERTIFICATIONS
+                </h5>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-[11px]">
+                  <div>
+                    <p class="font-bold text-slate-900">SAP Certified Associate</p>
+                    <p class="text-slate-600">SAP S/4HANA Cloud Private Edition — Sourcing and Procurement</p>
+                  </div>
+                  <div>
+                    <p class="font-bold text-slate-900">SAP Certified</p>
+                    <p class="text-slate-600">Positioning AI in the Autonomous Enterprise</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="px-4 sm:px-6 py-3 sm:py-4 border-t border-indigo-200 dark:border-slate-800 flex justify-end bg-indigo-50/50 dark:bg-slate-800/50">
+        <button id="resume-done-btn" type="button" class="px-4 py-2 rounded-lg bg-violet-500 text-white text-sm font-medium hover:bg-violet-600 transition-colors cursor-pointer">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="max-w-5xl mx-auto px-4 sm:px-6 py-8 border-t border-indigo-200 dark:border-slate-800 text-sm text-slate-600 dark:text-slate-400 flex flex-col sm:flex-row items-center justify-between gap-4">
+    <span>&copy; 2026 Anvar Basha Thollamadugu • SAP MDG Functional Consultant</span>
+    <div class="flex items-center gap-4 text-xs font-semibold text-indigo-800 dark:text-indigo-400">
+      <a href="https://www.linkedin.com/in/anvarbasha" target="_blank" rel="noopener noreferrer" class="hover:text-violet-600 dark:hover:text-violet-400">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script>
+    // 0. DARK / LIGHT MODE TOGGLE LOGIC
+    const themeToggleBtn = document.getElementById('theme-toggle-btn');
+    const themeIconMoon = document.getElementById('theme-icon-moon');
+    const themeIconSun = document.getElementById('theme-icon-sun');
+    const themeToggleLabel = document.getElementById('theme-toggle-label');
+
+    function applyTheme(isDark, persist = true) {
+      if (isDark) {
+        document.documentElement.classList.add('dark');
+        themeIconMoon.classList.add('hidden');
+        themeIconSun.classList.remove('hidden');
+        themeToggleLabel.textContent = 'Light Mode';
+      } else {
+        document.documentElement.classList.remove('dark');
+        themeIconMoon.classList.remove('hidden');
+        themeIconSun.classList.add('hidden');
+        themeToggleLabel.textContent = 'Dark Mode';
+      }
+      if (persist) try {
+        localStorage.setItem('anvar_portfolio_theme', isDark ? 'dark' : 'light');
+      } catch (e) {
+        // Ignore storage error in restricted preview
+      }
+    }
+
+    // Sync icons/label with the theme chosen by the head script (saved or system preference)
+    applyTheme(document.documentElement.classList.contains('dark'), false);
+
+    themeToggleBtn.addEventListener('click', () => {
+      const isCurrentlyDark = document.documentElement.classList.contains('dark');
+      const root = document.documentElement;
+      const apply = () => applyTheme(!isCurrentlyDark);
+      root.classList.add('theme-switching');
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (document.startViewTransition && !reduce) {
+        document.startViewTransition(apply).finished.finally(() => root.classList.remove('theme-switching'));
+      } else {
+        apply();
+        requestAnimationFrame(() => requestAnimationFrame(() => root.classList.remove('theme-switching')));
+      }
+    });
+
+    // 0B. FLOATING SCROLL-TO-TOP ARROW BUTTON
+    const scrollTopBtn = document.getElementById('scroll-top-btn');
+
+    let scrollTicking = false;
+    window.addEventListener('scroll', () => {
+      if (scrollTicking) return;
+      scrollTicking = true;
+      requestAnimationFrame(() => {
+        const show = window.scrollY > 250;
+        scrollTopBtn.classList.toggle('hidden', !show);
+        scrollTopBtn.classList.toggle('flex', show);
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        document.getElementById('scroll-progress').style.width = (max > 0 ? Math.min(100, window.scrollY / max * 100) : 0) + '%';
+        scrollTicking = false;
+      });
+    }, { passive: true });
+
+    scrollTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // 1. INTEGRATION ARCHITECTURE STAGES
+    const integrationStages = [
+      {
+        title: 'Stage 1: SAP Ariba Supplier Management (SLP) → SAP MDG via Web Services',
+        protocol: 'SOAP Web Services / SOA Manager',
+        desc: 'Suppliers register and qualify in SAP Ariba Supplier Lifecycle and Performance (SLP). Once approved, supplier onboarding payloads are transmitted to SAP MDG in real time via SOAP Web Services (BusinessPartnerSUITEBulkReplicateRequest_In) to automatically trigger a governance Change Request.',
+        objects: 'Ariba SLP Questionnaires, BusinessPartnerSUITEBulkReplicateRequest, SOAMANAGER Endpoints, Web Service Payload Monitoring.',
+        checks: 'Mandatory tax ID, bank key, and address completeness checks prior to Change Request creation in SAP MDG.'
+      },
+      {
+        title: 'Stage 2: Central Governance in SAP MDG (MDG-BP & MDG-S)',
+        protocol: 'Staging Area • BRF+ • CVI',
+        desc: 'Incoming supplier requests land in the MDG staging tables. Data stewards and finance/procurement approvers review the record through BRF+ rule-based workflows, run duplicate checks, and activate the record; Customer-Vendor Integration (CVI) keeps the vendor and Business Partner data in sync.',
+        objects: 'Change Request Types, BRF+ Decision Tables (Single-Value & User Agent), BP Roles (FLVN00 / FLVN01), CVI Mapping.',
+        checks: 'Address & Tax Duplicate Check, Company Code reconciliation account derivations, and Purchasing Org field validations.'
+      },
+      {
+        title: 'Stage 3: SAP MDG → Downstream SAP ECC Systems via IDocs',
+        protocol: 'DRF (Data Replication Framework) • ALE / IDoc',
+        desc: 'Upon final Change Request activation, the Data Replication Framework (DRF) distributes the governed Supplier and Business Partner master data to target SAP ECC systems using standard ALE IDocs and Key Mapping (UKMS) to keep vendor numbers synchronized.',
+        objects: 'DRF Replication Models, Message Types CREMAS (Vendor Master), ADRMAS (Central Address), CLFMAS (Classification), IDoc Monitoring.',
+        checks: 'Key Mapping verification between MDG BP ID and ECC Vendor, segment filtering, and automated error reprocessing.'
+      },
+      {
+        title: 'Stage 4: SAP ECC Materials Management (SAP MM) Procurement Execution',
+        protocol: 'SAP ECC • SAP MM Purchasing Views',
+        desc: 'Replicated vendor records populate SAP ECC vendor master tables with complete Purchasing Organization data so procurement teams can immediately execute Procure-to-Pay (P2P) transactions without master data errors.',
+        objects: 'General, Company Code & Purchasing Organization Views, Purchasing Info Records, Source Lists, Purchase Requisitions & Purchase Orders.',
+        checks: 'Order currency, Incoterms, Payment Terms, Partner Functions (OA, VN, PI), and GR-Based Invoice Verification flags.'
+      }
+    ];
+
+    const stageButtons = document.querySelectorAll('.stage-btn');
+    const stageTitle = document.getElementById('stage-title');
+    const stageProtocol = document.getElementById('stage-protocol');
+    const stageDesc = document.getElementById('stage-desc');
+    const stageObjects = document.getElementById('stage-objects');
+    const stageChecks = document.getElementById('stage-checks');
+
+    function renderStage(index) {
+      const s = integrationStages[index];
+      stageTitle.textContent = s.title;
+      stageProtocol.textContent = s.protocol;
+      stageDesc.textContent = s.desc;
+      stageObjects.textContent = s.objects;
+      stageChecks.textContent = s.checks;
+      const card = document.getElementById('stage-detail-card');
+      card.classList.remove('fade-swap'); void card.offsetWidth; card.classList.add('fade-swap');
+    }
+
+    stageButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const idx = parseInt(btn.getAttribute('data-stage'), 10);
+        stageButtons.forEach(b => {
+          b.className = 'stage-btn text-left p-4 rounded-xl border border-indigo-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-violet-300 transition-all cursor-pointer';
+        });
+        btn.className = 'stage-btn text-left p-4 rounded-xl border-2 border-violet-500 bg-violet-50/70 dark:bg-slate-900 transition-all cursor-pointer';
+        renderStage(idx);
+        stageButtons.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+      });
+    });
+
+    renderStage(0);
+    stageButtons[0].setAttribute('aria-pressed', 'true');
+
+    // 2. PROJECT DATA ARRAY WITH CASE STUDY DETAILS
+    const projects = [
+      {
+        id: 'ariba-mdg-webservices',
+        title: 'SAP Ariba Supplier Management to MDG Integration via Web Services',
+        category: 'integration',
+        badge: 'Ariba & Web Services',
+        badgeColor: 'bg-violet-100 dark:bg-violet-950 text-violet-800 dark:text-violet-300 border border-violet-200 dark:border-violet-800',
+        description: 'Integrated SAP Ariba Supplier Lifecycle & Performance (SLP) with SAP MDG using SOAP Web Services for automated supplier onboarding and bidirectional status sync.',
+        challenge: 'Suppliers onboarded in SAP Ariba SLP had to be manually re-keyed into SAP MDG, causing data mismatches and onboarding delays.',
+        solution: 'Configured SOA Manager web service endpoints and payload mappings so Ariba supplier registrations automatically create MDG-S Change Requests and return ERP vendor IDs upon activation.',
+        skills: ['SAP Ariba SLP', 'SOAP Web Services', 'SOA Manager', 'Payload Monitoring']
+      },
+      {
+        id: 'mdg-ecc-idoc-replication',
+        title: 'SAP MDG to SAP ECC Supplier Replication via ALE IDocs & DRF',
+        category: 'integration',
+        badge: 'ECC IDoc Replication',
+        badgeColor: 'bg-indigo-100 dark:bg-indigo-950 text-indigo-800 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800',
+        description: 'Configured Data Replication Framework (DRF) outbound replication from SAP MDG to multiple SAP ECC systems using CREMAS and ADRMAS IDocs.',
+        challenge: 'Regional SAP ECC systems required real-time vendor master updates with accurate address, bank, and purchasing views after central MDG approval.',
+        solution: 'Set up DRF replication models, partner profiles, key mapping (UKMS), and CREMAS/ADRMAS serialization to distribute governed supplier records to target SAP ECC landscapes.',
+        skills: ['MDG to SAP ECC', 'ALE IDocs (CREMAS/ADRMAS)', 'DRF Replication', 'Key Mapping (UKMS)']
+      },
+      {
+        id: 'supplier-onboarding',
+        title: 'Global Supplier Governance (MDG-S) & SAP MM Purchasing Alignment',
+        category: 'supplier',
+        badge: 'Supplier & SAP MM',
+        badgeColor: 'bg-violet-100 dark:bg-violet-950 text-violet-800 dark:text-violet-300 border border-violet-200 dark:border-violet-800',
+        description: 'Designed MDG-S Change Requests and validations covering SAP MM Purchasing Organization views, partner functions, Incoterms, and payment terms.',
+        challenge: 'Incomplete purchasing view data in vendor masters caused blocked Purchase Orders and invoice verification errors in downstream SAP MM.',
+        solution: 'Built mandatory field controls and derivation rules for SAP MM purchasing attributes (order currency, payment terms, partner roles, and schema groups) during MDG-S approval.',
+        skills: ['MDG-S', 'SAP MM Purchasing Views', 'Partner Functions', 'Procure-to-Pay (P2P)']
+      },
+      {
+        id: 'bp-consolidation',
+        title: 'Central Business Partner (MDG-BP) & CVI Synchronization',
+        category: 'bp',
+        badge: 'Business Partner',
+        badgeColor: 'bg-indigo-100 dark:bg-indigo-950 text-indigo-800 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800',
+        description: 'Implemented central Business Partner governance with Customer-Vendor Integration (CVI), role groupings, number ranges, and automated DRF replication.',
+        challenge: 'Disparate Business Partner and Vendor account groups led to synchronization failures during CVI conversion.',
+        solution: 'Configured BP roles (FLVN00/FLVN01), number range assignments, CVI field mappings, and tax/bank validations for clean Business Partner creation.',
+        skills: ['MDG-BP', 'CVI Integration', 'Account Groups & Number Ranges', 'DRF Replication']
+      },
+      {
+        id: 'brfplus-workflows',
+        title: 'BRF+ Rule-Based Workflow & Duplicate Check Automation',
+        category: 'workflow',
+        badge: 'Workflow & Quality',
+        badgeColor: 'bg-violet-100 dark:bg-violet-950 text-violet-800 dark:text-violet-300 border border-violet-200 dark:border-violet-800',
+        description: 'Designed Single-Value, User Agent, and Non-User Agent decision tables in BRF+ alongside custom validations, derivations, and tax/address duplicate checks.',
+        challenge: 'Manual approval routing slowed down master data stewardship and allowed duplicate vendor creation across purchasing organizations.',
+        solution: 'Built dynamic BRF+ Rule-Based Workflows routing Change Requests by company code and purchasing org, paired with automated duplicate checks.',
+        skills: ['BRF+ Decision Tables', 'Validations & Derivations', 'Duplicate Check', 'SLA Routing']
+      },
+      {
+        id: 'bp-data-model',
+        title: 'BP Data Model Extension & FPM UI Customization',
+        category: 'bp',
+        badge: 'Business Partner',
+        badgeColor: 'bg-indigo-100 dark:bg-indigo-950 text-indigo-800 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800',
+        description: 'Extended the standard BP data model with custom compliance attributes and configured Floorplan Manager (FPM) UIBBs for streamlined steward review.',
+        challenge: 'Business data stewards needed custom regulatory and Ariba external ID fields visible only during specific workflow approval steps.',
+        solution: 'Extended the BP data model, completed SMT mapping, and customized FPM OVP/UIBB layouts with step-dependent field control (read-only/mandatory/hidden).',
+        skills: ['BP Data Model', 'SMT Mapping', 'FPM UI Configuration', 'Field Control']
+      }
+    ];
+
+    // 3. RENDER PROJECTS FUNCTION
+    const projectsGrid = document.getElementById('projects-grid');
+    const projectCount = document.getElementById('project-count');
+    const filterButtons = document.querySelectorAll('.filter-btn');
+
+    function renderProjects(activeFilter) {
+      const filtered = activeFilter === 'all'
+        ? projects
+        : projects.filter(item => item.category === activeFilter);
+
+      projectCount.textContent = filtered.length;
+
+      projectsGrid.innerHTML = filtered.map(project => `
+        <article
+          data-project-id="${project.id}"
+          tabindex="0" role="button" aria-label="Open case study: ${project.title}"
+          class="project-card focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 bg-white dark:bg-slate-900 rounded-xl border border-indigo-200 dark:border-slate-800 p-6 flex flex-col justify-between shadow-sm hover:border-violet-400 dark:hover:border-violet-500 hover:shadow-md transition-all cursor-pointer group"
+        >
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold ${project.badgeColor}">
+                ${project.badge}
+              </span>
+              <span class="text-xs font-semibold text-violet-600 dark:text-violet-400 group-hover:translate-x-0.5 transition-transform">
+                View Case Study →
+              </span>
+            </div>
+            <h3 class="font-semibold text-lg text-slate-900 dark:text-white mb-2">${project.title}</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
+              ${project.description}
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-3 border-t border-indigo-100 dark:border-slate-800">
+            ${project.skills.map(skill => `
+              <span class="px-2.5 py-0.5 rounded-md text-xs font-medium bg-indigo-50 dark:bg-slate-800 text-indigo-900 dark:text-indigo-300 border border-indigo-200/60 dark:border-slate-700">${skill}</span>
+            `).join('')}
+          </div>
+        </article>
+      `).join('');
+
+    }
+
+    // 4. CASE STUDY MODAL LOGIC
+    const caseModal = document.getElementById('case-modal');
+    const modalBadge = document.getElementById('modal-badge');
+    const modalTitle = document.getElementById('modal-title');
+    const modalChallenge = document.getElementById('modal-challenge');
+    const modalSolution = document.getElementById('modal-solution');
+    const modalSkills = document.getElementById('modal-skills');
+    const closeModalBtn = document.getElementById('close-modal-btn');
+    const modalDoneBtn = document.getElementById('modal-done-btn');
+
+    function openCaseModal(projectId) {
+      const project = projects.find(p => p.id === projectId);
+      if (!project) return;
+
+      modalBadge.className = `inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold mb-2 ${project.badgeColor}`;
+      modalBadge.textContent = project.badge;
+      modalTitle.textContent = project.title;
+      modalChallenge.textContent = project.challenge;
+      modalSolution.textContent = project.solution;
+      modalSkills.innerHTML = project.skills.map(s => `
+        <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-indigo-50 dark:bg-slate-800 text-indigo-900 dark:text-indigo-300 border border-indigo-200 dark:border-slate-700">${s}</span>
+      `).join('');
+
+      lastFocus = document.activeElement;
+      caseModal.classList.remove('hidden');
+      caseModal.classList.add('flex');
+      document.body.classList.add('overflow-hidden');
+      closeModalBtn.focus();
+    }
+
+    function closeCaseModal() {
+      caseModal.classList.add('hidden');
+      caseModal.classList.remove('flex');
+      document.body.classList.remove('overflow-hidden');
+      if (lastFocus) lastFocus.focus();
+    }
+
+    closeModalBtn.addEventListener('click', closeCaseModal);
+    modalDoneBtn.addEventListener('click', closeCaseModal);
+    caseModal.addEventListener('click', (e) => {
+      if (e.target === caseModal) closeCaseModal();
+    });
+
+    // 5. FILTER BUTTON CLICK LISTENER
+    filterButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        const selected = button.getAttribute('data-filter');
+
+        filterButtons.forEach(btn => {
+          btn.classList.remove('bg-violet-500', 'text-white');
+          btn.classList.add('bg-white', 'dark:bg-slate-900', 'border', 'border-indigo-300', 'dark:border-slate-700', 'text-indigo-800', 'dark:text-indigo-300');
+        });
+        button.classList.remove('bg-white', 'dark:bg-slate-900', 'border', 'border-indigo-300', 'dark:border-slate-700', 'text-indigo-800', 'dark:text-indigo-300');
+        button.classList.add('bg-violet-500', 'text-white');
+
+        filterButtons.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+        renderProjects(selected);
+      });
+    });
+
+    renderProjects('all');
+
+    // 6. STRUCTURED RESUME PREVIEW & PDF DOWNLOAD LOGIC
+    const previewResumeBtn = document.getElementById('preview-resume-btn');
+    const resumeModal = document.getElementById('resume-modal');
+    const closeResumeModalBtn = document.getElementById('close-resume-modal-btn');
+
+    function openResumeModal() {
+      lastFocus = document.activeElement;
+      resumeModal.classList.remove('hidden');
+      resumeModal.classList.add('flex');
+      document.body.classList.add('overflow-hidden');
+      closeResumeModalBtn.focus();
+    }
+
+    function closeResumeModal() {
+      resumeModal.classList.add('hidden');
+      resumeModal.classList.remove('flex');
+      document.body.classList.remove('overflow-hidden');
+      if (lastFocus) lastFocus.focus();
+    }
+
+    previewResumeBtn.addEventListener('click', openResumeModal);
+    closeResumeModalBtn.addEventListener('click', closeResumeModal);
+    document.getElementById('resume-done-btn').addEventListener('click', closeResumeModal);
+    resumeModal.addEventListener('click', (e) => {
+      if (e.target === resumeModal) closeResumeModal();
+    });
+
+    // 7. COPY EMAIL BUTTON & DIRECT MESSAGE FORM
+    const copyBtn = document.getElementById('copy-email-btn');
+    const emailText = document.getElementById('email-text');
+
+    copyBtn.addEventListener('click', () => {
+      const email = emailText.textContent.trim();
+
+      const showCopied = () => {
+        copyBtn.textContent = 'Copied!';
+        copyBtn.classList.remove('bg-violet-500', 'hover:bg-violet-600');
+        copyBtn.classList.add('bg-indigo-600', 'hover:bg-indigo-700');
+        setTimeout(() => {
+          copyBtn.textContent = 'Copy Email';
+          copyBtn.classList.remove('bg-indigo-600', 'hover:bg-indigo-700');
+          copyBtn.classList.add('bg-violet-500', 'hover:bg-violet-600');
+        }, 2000);
+      };
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(showCopied).catch(() => {
+          fallbackCopy(email, showCopied);
+        });
+      } else {
+        fallbackCopy(email, showCopied);
+      }
+    });
+
+    function fallbackCopy(text, onSuccess) {
+      const tempInput = document.createElement('textarea');
+      tempInput.value = text;
+      tempInput.style.position = 'fixed';
+      tempInput.style.opacity = '0';
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        onSuccess();
+      } catch (e) {
+        copyBtn.textContent = 'Select & Copy';
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    // 8. ACCESSIBILITY & RESPONSIVE HELPERS
+    let lastFocus = null;
+
+    // Project cards: event delegation + keyboard support
+    projectsGrid.addEventListener('click', (e) => {
+      const card = e.target.closest('.project-card');
+      if (card) openCaseModal(card.dataset.projectId);
+    });
+    projectsGrid.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      const card = e.target.closest('.project-card');
+      if (card) { e.preventDefault(); openCaseModal(card.dataset.projectId); }
+    });
+
+    // Escape closes whichever modal is open
+    document.addEventListener('keydown', (e) => {
+      if (e.key !== 'Escape') return;
+      if (!caseModal.classList.contains('hidden')) closeCaseModal();
+      else if (!resumeModal.classList.contains('hidden')) closeResumeModal();
+    });
+
+    // Mobile menu
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    function setMenu(open) {
+      mobileMenu.classList.toggle('hidden', !open);
+      menuBtn.setAttribute('aria-expanded', String(open));
+    }
+    menuBtn.addEventListener('click', () => setMenu(mobileMenu.classList.contains('hidden')));
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+    window.matchMedia('(min-width: 1024px)').addEventListener('change', (e) => { if (e.matches) setMenu(false); });
+
+    // 9. SCROLL REVEAL + ACTIVE NAV LINK
+    if ('IntersectionObserver' in window) {
+      const revealEls = document.querySelectorAll('main > section:not(#about)');
+      const revealObs = new IntersectionObserver((entries, obs) => {
+        entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); obs.unobserve(en.target); } });
+      }, { threshold: 0.06 });
+      revealEls.forEach(el => { el.classList.add('reveal'); revealObs.observe(el); });
+
+      const navLinks = document.querySelectorAll('header a[href^="#"], #mobile-menu a');
+      const navObs = new IntersectionObserver((entries) => {
+        entries.forEach(en => {
+          if (!en.isIntersecting) return;
+          navLinks.forEach(a => a.classList.toggle('nav-active', a.getAttribute('href') === '#' + en.target.id));
+        });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      document.querySelectorAll('main > section[id]').forEach(sec => navObs.observe(sec));
+    }
+  </script>
+
+</body>
+</html>
